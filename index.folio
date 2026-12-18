@@ -1,0 +1,27 @@
+---
+title: Welcome to Folio
+author: Local Capsule
+date: 2026-12-18
+lang: en
+summary: Native Android starter capsule with one-click publishing.
+---
+
+# Welcome to Folio
+
+This native Kotlin app runs **completely offline** and has zero third-party dependencies. Edit any page with the **Edit** button, add pages in **Pages**, and tap **Menu → Publish to GitHub Pages** when you want to put your capsule online in one click.
+
+## Explore
+
+=> /spec.folio Folio v1 Spec Summary
+=> /feed.folio Updates Feed
+=> /about.folio How One-Click Publishing Works
+
+## Privacy-First Media & Forms
+
+Media cards never auto-fetch across the network. They display alt-text first until you tap:
+
+=! demo:noise-diagram Layered diagram: Noise XX/IK transport, F/1 framing, verified text/folio
+
+=? /guestbook Preview a local POST wire frame
+
+> "Small protocols succeed when reading feels calm and building stays simple."
