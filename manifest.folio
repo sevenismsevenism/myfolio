@@ -1,0 +1,10 @@
+folio-manifest: 1
+generated: 2026-12-18T23:50:17Z
+/about.folio	626	sha256:mhqnlaschgdyzsoymm3yi7473xjh6eywri2rdpun25eamw4hb5nq	text/folio	How One-Click Publishing Works
+/feed.folio	288	sha256:wpzrbhjy55hj5htctitcv774kf7lxvsliwc2iewvhilysreggufa	text/folio	Updates Feed
+/index.folio	895	sha256:nzwhtldyiued2caipgeasv2p5igbnaclfdanxwynh2eg4od26kyq	text/folio	Welcome to Folio
+/spec.folio	753	sha256:k334hxhgteh27e4ojyz7aoyqdzga47ckst2cnpmkhk3b5s6lgrtq	text/folio	Folio v1 Spec Summary
+---
+alg: ed25519
+key: v7x6pm6mmkfzdi3ktx22nvzd353eoqq2ylbqj5s2jmyn4wbq5xkq
+sig: gbcqeib4dfinp3qlay3fczcqwbcfqibyuk33dpp35od4p3btyzf6hwa5fibccag5x5en6sycahybfas6mjgxn7dsj7qnqmizlp76i3orwb2k5nbgbi
