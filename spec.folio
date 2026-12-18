@@ -1,0 +1,31 @@
+---
+title: Folio v1 Spec Summary
+date: 2026-12-18
+lang: en
+summary: Framing, headers, and text/folio syntax overview.
+---
+
+# Folio v1 Spec Summary
+
+| Protocol | Port | Transport | Uploads |
+|---|---|---|---|
+| Gopher | 70 | Plain TCP | Type 7 |
+| Gemini | 1965 | TCP + TLS | Titan |
+| Spartan | 300 | Plain TCP | Built-in |
+| Folio | 1966 | TCP + Noise | Built-in POST |
+
+## Request Example
+
+```F/1 conditional fetch
+>>> GET example.org /feed.folio F/1
+>>> if-hash: m4k2v8q9...
+<<< 34 Not Modified
+```
+
+- Closed header set (no cookies or Referer)
+- Verified body digests (SHA-256 here; BLAKE3 on live TCP)
+  - Blocks ETag-style supercookies
+  - Detects tampered static mirrors
+- Rotation-safe keys & host-scoped identities
+
+=> /index.folio Back to Home
