@@ -1,0 +1,17 @@
+---
+title: How One-Click Publishing Works
+date: 2026-12-18
+lang: en
+summary: Free static hosting on GitHub Pages with signed manifests.
+---
+
+# One-Click Publishing
+
+1. Create a free public repo on GitHub (for example `my-folio`)
+2. Enable **Settings → Pages → Deploy from branch (main / root)**
+3. Create a fine-grained token limited to **only that repo** with `Contents: Read and write`
+4. In this app tap **Menu → Publish to GitHub Pages**
+
+Every upload signs `manifest.folio`, pushes all `.folio` files, adds `.nojekyll`, and generates a clean zero-JS `index.html` for regular browsers.
+
+=> /index.folio Back to Home
